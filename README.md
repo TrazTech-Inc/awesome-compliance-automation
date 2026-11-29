@@ -66,6 +66,7 @@ Governance, Risk, and Compliance platforms that centralize audit readiness, cont
 | [OneTrust](https://onetrust.com) | Enterprise | GDPR, CCPA, ISO 27001, NIST, 100+ regulations | Enterprise pricing | Privacy-first, largest regulatory intelligence database |
 | [Ostendio](https://ostendio.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, FedRAMP | Custom | MyVCM platform, collaborative audit prep |
 | [Resolver (Kroll)](https://www.resolver.com) | Enterprise | SOX, SOC 2, ISO 27001, NIST | Enterprise pricing | Integrated risk management |
+| [RiskRhino](https://riskrhino.com) | SME to Enterprise | DORA, ISO 27001, NIS2, GDPR, EU AI Act, CSRD/ESG, SOC 2 | From ~€10/yr (Basic); custom for enterprise | Embedded AI agents, EU data residency, 3LoD & BCM workflows |
 | [Scrut Automation](https://scrut.io) | SMB | SOC 2, ISO 27001, HIPAA, GDPR | Custom | Cloud-native, real-time risk monitoring |
 | [Scytale](https://scytale.ai) | SMB / Startups | SOC 2, ISO 27001, HIPAA, PCI DSS | Custom | Compliance-as-a-service model, concierge support |
 | [Secureframe](https://secureframe.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, PCI DSS, GDPR, NIST | From ~$8k/yr | Fast time-to-audit, AI-assisted questionnaires |
