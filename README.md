@@ -66,6 +66,7 @@ Governance, Risk, and Compliance platforms that centralize audit readiness, cont
 | [OneTrust](https://onetrust.com) | Enterprise | GDPR, CCPA, ISO 27001, NIST, 100+ regulations | Enterprise pricing | Privacy-first, largest regulatory intelligence database |
 | [Ostendio](https://ostendio.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, FedRAMP | Custom | MyVCM platform, collaborative audit prep |
 | [Resolver (Kroll)](https://www.resolver.com) | Enterprise | SOX, SOC 2, ISO 27001, NIST | Enterprise pricing | Integrated risk management |
+| [RiskRhino](https://riskrhino.com) | SME to Enterprise | DORA, ISO 27001, NIS2, GDPR, EU AI Act, CSRD/ESG, SOC 2 | Custom | Embedded AI agents, EU data residency, 3LoD & BCM workflows |
 | [Scrut Automation](https://scrut.io) | SMB | SOC 2, ISO 27001, HIPAA, GDPR | Custom | Cloud-native, real-time risk monitoring |
 | [Scytale](https://scytale.ai) | SMB / Startups | SOC 2, ISO 27001, HIPAA, PCI DSS | Custom | Compliance-as-a-service model, concierge support |
 | [Secureframe](https://secureframe.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, PCI DSS, GDPR, NIST | From ~$8k/yr | Fast time-to-audit, AI-assisted questionnaires |
@@ -114,6 +115,7 @@ Automating evidence gathering is critical to reducing audit fatigue and keeping 
 - [Tugboat Logic](https://tugboatlogic.com)  - Automated evidence collection with AI-driven policy suggestions. (discontinued - acquired by OneTrust)
 - [Vanta Autopilot](https://vanta.com)  - Automated evidence collection across 375+ integrations (AWS, Azure, GCP, GitHub, Okta, etc.).
 - [Wiz Evidence](https://wiz.io)  - Cloud-native evidence collection with contextual risk prioritization.
+- [ZeroTB](https://www.zerotb.ai)  - Checks GitHub, AWS, Google Workspace and Okta daily against the commitments in your SOC 2, ISO 27001 or HIPAA report and policies. Each gap goes through a repair your team approves, then is re-checked and kept as a signed record.
 
 ## Access Review Tools
 
@@ -299,6 +301,7 @@ SOC 2 (Service Organization Control 2) is the most common compliance framework f
 
 **Dedicated SOC 2 platforms:**
 - [TrazTech Workspace](https://traztech.ca)  - Free SOC 2 compliance tracking portal.
+- [Attestlane](https://attestlane.to)  - SOC 2 readiness for 1-50 person B2B software teams: AI-drafted policies for the team to review, a 39-item evidence checklist, and an auditor-ready package. Readiness only, not an audit.
 - [Drata](https://drata.com)  - End-to-end SOC 2 automation with autopilot evidence collection and audit-ready reports.
 - [Laika](https://heylaika.com)  - SOC 2 platform with compliance advisory included.
 - [Scytale](https://scytale.ai)  - SOC 2 compliance-as-a-service with concierge support.
