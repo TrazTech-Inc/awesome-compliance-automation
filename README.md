@@ -306,6 +306,7 @@ SOC 2 (Service Organization Control 2) is the most common compliance framework f
 - [Laika](https://heylaika.com)  - SOC 2 platform with compliance advisory included.
 - [Scytale](https://scytale.ai)  - SOC 2 compliance-as-a-service with concierge support.
 - [Secureframe](https://secureframe.com)  - Fast SOC 2 readiness with AI-assisted gap analysis.
+- [ShipReady Metrics](https://shipreadymetrics.com)  - Security and compliance readiness scoring from a company's website, repositories and cloud setup, with a prioritized fix list ahead of a SOC 2 audit.
 - [Sprinto](https://sprinto.com)  - Budget-friendly SOC 2 platform for startups.
 - [Strike Graph](https://strikegraph.com)  - Risk-first SOC 2 certification.
 - [Thoropass](https://thoropass.com)  - Combined platform + audit firm for a single SOC 2 engagement.
