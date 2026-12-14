@@ -397,6 +397,7 @@ The General Data Protection Regulation (GDPR) governs the processing of personal
 - [Securiti.ai](https://securiti.ai)  - Data command center with AI-driven data discovery, DSR automation, and consent management.
 - [Transcend](https://transcend.io)  - Privacy infrastructure for data mapping, consent, and automated DSR fulfillment across every system.
 - [TrustArc](https://trustarc.com)  - Privacy management with data inventory, assessments, cookie consent, and individual rights.
+- [TrustConsent](https://www.trustcomponent.com/en/products/consent) - EU-hosted cookie consent manager with browser script controls, consent records, and a scanner for cookies and requests.
 - [Vanta GDPR](https://vanta.com)  - GDPR program management with automated evidence and control monitoring.
 - [WireWheel (acquired by Osano)](https://wirewheel.io)  - Privacy management with data mapping, DSAR automation, and assessment workflows.
 
