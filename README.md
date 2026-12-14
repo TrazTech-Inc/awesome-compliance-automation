@@ -60,6 +60,7 @@ Governance, Risk, and Compliance platforms that centralize audit readiness, cont
 | [Centraleyes](https://centraleyes.com) | Mid-Market | NIST, ISO 27001, SOC 2, GDPR, CIS | Custom | Automated risk quantification |
 | [Cypago](https://cypago.com) | SMB to Mid-Market | SOC 2, ISO 27001, GDPR, HIPAA | Custom | Cyber GRC automation, context-aware evidence |
 | [Drata](https://drata.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, PCI DSS, GDPR, SOX ITGC | From ~$10k/yr | Autopilot evidence collection, custom frameworks |
+| [GRCompliance Core](https://github.com/Sectutor/GRCompliance-Core) | SMB / Startups | ISO 27001, NIS2, SOC 2 (partial), GDPR | Free, open source (AGPL-3.0); paid Premium edition | Self-hosted with Docker; controls, risk register, policies, evidence and audits in one place |
 | [Hyperproof](https://hyperproof.io) | Mid-Market to Enterprise | SOC 2, ISO 27001, HIPAA, PCI DSS, NIST, FedRAMP | Custom | Hypersync evidence collection, cross-framework mapping |
 | [Laika](https://heylaika.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, PCI DSS, GDPR | Custom | Combines platform with compliance advisory |
 | [LogicGate Risk Cloud](https://www.logicgate.com) | Mid-Market to Enterprise | SOC 2, ISO 27001, NIST, SOX, custom | Custom | No-code workflow builder, flexible data model |
