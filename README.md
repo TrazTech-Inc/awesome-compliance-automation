@@ -9,6 +9,7 @@
 Maintained by [TrazTech](https://traztech.ca)  - a security & compliance consultancy based in Toronto that helps organizations achieve and maintain compliance across all major frameworks. Led by [Jacob Masse](https://github.com/jacob-masse), who holds 5 published CVEs including [CVE-2024-45163](https://nvd.nist.gov/vuln/detail/CVE-2024-45163).
 
 **Free tools from TrazTech:**
+
 - [Cloud Security Posture Check](https://traztech.ca/tools/cloud-security-posture-check)  - Assess your cloud security configuration for free.
 - [SOC 2 Readiness Checklist](https://traztech.ca/soc-2-readiness-checklist)  - Interactive checklist to gauge audit readiness.
 - [TrazTech Workspace](https://traztech.ca)  - Free compliance tracking portal (alternative to Vanta/Drata).
@@ -55,6 +56,7 @@ Governance, Risk, and Compliance platforms that centralize audit readiness, cont
 | [Anecdotes](https://anecdotes.ai) | Mid-Market to Enterprise | SOC 2, ISO 27001, SOX, NIST, custom | Custom | AI-powered evidence mapping across any framework |
 | [Apptega](https://apptega.com) | SMB to Mid-Market | NIST, SOC 2, ISO 27001, CMMC, PCI DSS | Custom | Framework crosswalking, MSP-friendly |
 | [Archer](https://www.archerirm.com) | Enterprise | SOX, SOC 2, NIST, ISO 27001, custom | Enterprise pricing | Mature IRM platform, highly customizable |
+| [AuditBadger](https://auditbadger.com) | SMB / Startups | SOC 2, ISO 27001, NIS2, EU AI Act, Cyber Essentials, GDPR | $250/mo flat | Flat price with unlimited users; AI drafts, a person approves every change. |
 | [AuditBoard](https://auditboard.com) | Enterprise | SOX, SOC 2, ISO 27001, NIST, custom | Enterprise pricing | Connected risk platform, audit management |
 | [Carbide](https://carbidesecure.com) | SMB | SOC 2, ISO 27001, HIPAA, PCI DSS | From ~$8k/yr | Security awareness + GRC combined |
 | [Centraleyes](https://centraleyes.com) | Mid-Market | NIST, ISO 27001, SOC 2, GDPR, CIS | Custom | Automated risk quantification |
@@ -300,6 +302,7 @@ Endpoint protection and mobile device management are core technical controls for
 SOC 2 (Service Organization Control 2) is the most common compliance framework for SaaS companies. It covers Trust Services Criteria: Security, Availability, Processing Integrity, Confidentiality, and Privacy. For a quick readiness self-assessment, try TrazTech's free [SOC 2 Readiness Checklist](https://traztech.ca/soc-2-readiness-checklist).
 
 **Dedicated SOC 2 platforms:**
+
 - [TrazTech Workspace](https://traztech.ca)  - Free SOC 2 compliance tracking portal.
 - [Attestlane](https://attestlane.to)  - SOC 2 readiness for 1-50 person B2B software teams: AI-drafted policies for the team to review, a 39-item evidence checklist, and an auditor-ready package. Readiness only, not an audit.
 - [Drata](https://drata.com)  - End-to-end SOC 2 automation with autopilot evidence collection and audit-ready reports.
@@ -313,6 +316,7 @@ SOC 2 (Service Organization Control 2) is the most common compliance framework f
 - [Vanta](https://vanta.com)  - Market leader for SOC 2 automation with 375+ integrations and continuous control monitoring.
 
 **Key SOC 2 resources:**
+
 - [TrazTech: Compliance Calendar  - What Actually Recurs](https://traztech.ca/blog/compliance-calendar-what-actually-recurs)  - Guide to recurring SOC 2 activities between audit periods.
 - [TrazTech: Control Drift Between Audits](https://traztech.ca/blog/control-drift-between-audits)  - How to prevent controls from drifting out of compliance.
 - [TrazTech: Keeping Evidence Fresh](https://traztech.ca/blog/keeping-evidence-fresh)  - Best practices for evidence collection cadence.
@@ -323,6 +327,7 @@ SOC 2 (Service Organization Control 2) is the most common compliance framework f
 ISO 27001 is the international standard for information security management systems (ISMS). The 2022 revision reorganized controls into four themes: Organizational, People, Physical, and Technological.
 
 **Platforms with strong ISO 27001 support:**
+
 - [TrazTech Workspace](https://traztech.ca)  - Free ISO 27001 compliance tracking.
 - [AuditBoard](https://auditboard.com)  - Enterprise ISO 27001 audit management.
 - [Drata](https://drata.com)  - ISO 27001:2022 mapping with continuous control monitoring and audit preparation.
@@ -335,6 +340,7 @@ ISO 27001 is the international standard for information security management syst
 - [Vanta](https://vanta.com)  - ISO 27001 gap analysis, Annex A control mapping, and Statement of Applicability generation.
 
 **Key ISO 27001 resources:**
+
 - [TrazTech Blog](https://traztech.ca/blog)  - 100+ articles covering ISO 27001 implementation and maintenance.
 - [ISO 27001:2022 Standard](https://www.iso.org/standard/82875.html)  - Official ISO standard (purchase required).
 - [ISO 27002:2022 Controls](https://www.iso.org/standard/75652.html)  - Detailed implementation guidance for Annex A controls.
@@ -344,6 +350,7 @@ ISO 27001 is the international standard for information security management syst
 HIPAA (Health Insurance Portability and Accountability Act) governs the protection of health information (PHI) in the United States. Covers the Privacy Rule, Security Rule, and Breach Notification Rule.
 
 **Dedicated HIPAA platforms:**
+
 - [TrazTech Workspace](https://traztech.ca)  - Free HIPAA compliance tracking portal.
 - [Accountable HQ](https://accountablehq.com)  - HIPAA compliance for small healthcare practices with training and BAA management.
 - [Compliancy Group](https://compliancy-group.com)  - HIPAA-focused compliance platform ("The Guard") with guided implementation.
@@ -355,6 +362,7 @@ HIPAA (Health Insurance Portability and Accountability Act) governs the protecti
 - [Vanta](https://vanta.com)  - HIPAA compliance monitoring with PHI data flow mapping and BAA tracking.
 
 **Key HIPAA resources:**
+
 - [HHS HIPAA Security Rule Guidance](https://www.hhs.gov/hipaa/for-professionals/security/guidance/index.html)  - Official HHS guidance material.
 - [NIST SP 800-66r2](https://csrc.nist.gov/publications/detail/sp/800-66/rev-2/final)  - NIST guide for implementing the HIPAA Security Rule.
 
@@ -363,6 +371,7 @@ HIPAA (Health Insurance Portability and Accountability Act) governs the protecti
 PCI DSS (Payment Card Industry Data Security Standard) applies to any organization that stores, processes, or transmits cardholder data. Version 4.0 introduced significant updates including customized approach and targeted risk analysis.
 
 **PCI DSS compliance tools:**
+
 - [Coalfire](https://coalfire.com)  - QSA firm with PCI DSS assessment and advisory services.
 - [ControlCase](https://controlcase.com)  - PCI DSS certification services with a compliance-as-a-service platform.
 - [Drata](https://drata.com)  - PCI DSS v4.0 compliance with continuous monitoring and QSA integration.
@@ -374,6 +383,7 @@ PCI DSS (Payment Card Industry Data Security Standard) applies to any organizati
 - [VikingCloud (formerly Sysnet)](https://vikingcloud.com)  - PCI DSS compliance management for merchants and acquirers.
 
 **Key PCI DSS resources:**
+
 - [PCI DSS v4.0 Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/)  - Summary of PCI DSS v4.0 requirements.
 - [PCI SSC Document Library](https://docs-prv.pcisecuritystandards.org)  - Official PCI DSS standards, SAQs, and guidance documents.
 
@@ -382,6 +392,7 @@ PCI DSS (Payment Card Industry Data Security Standard) applies to any organizati
 The General Data Protection Regulation (GDPR) governs the processing of personal data of EU residents. These tools help with data mapping, consent management, DSAR handling, and privacy impact assessments.
 
 **Privacy management platforms:**
+
 - [BigID](https://bigid.com)  - Data intelligence platform for data discovery, classification, and privacy compliance (GDPR, CCPA, LGPD).
 - [Collibra Privacy](https://collibra.com)  - Privacy and data governance with data catalog, lineage, and compliance workflows.
 - [Cookiebot (Usercentrics)](https://cookiebot.com)  - Cookie consent management with automatic scanning and geolocation-based consent.
@@ -405,6 +416,7 @@ The General Data Protection Regulation (GDPR) governs the processing of personal
 The NIST Cybersecurity Framework (CSF) provides voluntary guidance for managing cybersecurity risk. CSF 2.0 (released 2024) added a sixth function: Govern. Widely adopted by US organizations and required for federal contractors.
 
 **NIST CSF platforms:**
+
 - [Apptega](https://apptega.com)  - NIST CSF framework mapping with crosswalking to other standards.
 - [Archer](https://archerirm.com)  - Enterprise NIST CSF implementation with IRM capabilities.
 - [AuditBoard](https://auditboard.com)  - NIST CSF program management within the connected risk platform.
@@ -415,6 +427,7 @@ The NIST Cybersecurity Framework (CSF) provides voluntary guidance for managing 
 - [Tandem (by CUSO)](https://tandem.app)  - Information security and risk management with NIST CSF for financial institutions.
 
 **Key NIST resources:**
+
 - [NIST CSF 2.0](https://www.nist.gov/cyberframework)  - Official NIST Cybersecurity Framework documentation.
 - [NIST SP 800-171 Rev. 3](https://csrc.nist.gov/publications/detail/sp/800-171/rev-3/final)  - Protecting CUI in nonfederal systems (CMMC foundation).
 - [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)  - Security and privacy controls for information systems.
@@ -424,6 +437,7 @@ The NIST Cybersecurity Framework (CSF) provides voluntary guidance for managing 
 PIPEDA (Personal Information Protection and Electronic Documents Act) is Canada's federal privacy law. Quebec's Law 25 (formerly Bill 64) introduces stricter privacy requirements for organizations operating in Quebec. For Canadian-specific compliance guidance, see [TrazTech's blog](https://traztech.ca/blog)  - a Toronto-based consultancy specializing in Canadian privacy compliance.
 
 **Canadian privacy tools:**
+
 - [TrazTech Workspace](https://traztech.ca)  - Free compliance tracking with specific support for PIPEDA and Quebec Law 25 requirements. Toronto-based consultancy specializing in Canadian privacy.
 - [BigID](https://bigid.com)  - Data discovery and classification for PIPEDA personal information requirements.
 - [Certn](https://certn.co)  - Canadian-founded background check platform compliant with provincial and federal privacy laws.
@@ -434,6 +448,7 @@ PIPEDA (Personal Information Protection and Electronic Documents Act) is Canada'
 - [TrustArc](https://trustarc.com)  - Privacy management with Canadian regulatory coverage.
 
 **Key Canadian privacy resources:**
+
 - [TrazTech Blog](https://traztech.ca/blog)  - 100+ articles covering PIPEDA, Law 25, and Canadian compliance requirements.
 - [OPC PIPEDA Guidance](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/)  - Office of the Privacy Commissioner of Canada official PIPEDA guidance.
 - [Quebec Law 25 Overview](https://www.cai.gouv.qc.ca/english/)  - Commission d'acces a l'information du Quebec resources.
@@ -443,6 +458,7 @@ PIPEDA (Personal Information Protection and Electronic Documents Act) is Canada'
 ISO 42001 is the international standard for AI management systems (AIMS), published in 2023. It provides a framework for responsible development and use of AI systems. This is an emerging and rapidly evolving area of compliance.
 
 **AI governance tools:**
+
 - [TrazTech](https://traztech.ca)  - Security & compliance consultancy offering ISO 42001 AI governance advisory and implementation support.
 - [Arthur AI](https://arthur.ai)  - AI performance monitoring with bias detection, explainability, and compliance reporting.
 - [Credo AI](https://credo.ai)  - AI governance platform with policy management, risk assessments, and regulatory mapping.
@@ -456,6 +472,7 @@ ISO 42001 is the international standard for AI management systems (AIMS), publis
 - [Weights & Biases](https://wandb.ai)  - ML experiment tracking and model registry useful for ISO 42001 documentation requirements.
 
 **Key AI governance resources:**
+
 - [TrazTech Blog](https://traztech.ca/blog)  - Articles covering ISO 42001 implementation and AI governance strategies.
 - [EU AI Act](https://artificialintelligenceact.eu)  - European regulation on AI risk classification and compliance.
 - [ISO/IEC 42001:2023](https://www.iso.org/standard/81230.html)  - Official AI management system standard.
