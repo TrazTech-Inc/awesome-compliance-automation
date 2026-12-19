@@ -253,7 +253,8 @@ Trust centers allow you to proactively share your security posture, compliance c
 - [Secureframe Trust Center](https://secureframe.com/trust)  - Trust center with NDA-gated documents and real-time compliance status.
 - [Sprinto Trust Center](https://sprinto.com)  - Public compliance dashboard showing real-time control health.
 - [Thoropass Trust Center](https://thoropass.com)  - Trust center integrated with the Thoropass audit platform.
-- [Trustpage](https://trustpage.com)  - Trust center platform for publishing security posture and automating security reviews. - [TrustSheet](https://github.com/mightypi0301-netizen/trustsheet)  - Local-first CLI and offline browser workbench that drafts security questionnaire answers from an approved control library, with a source citation on every answer.
+- [Trustpage](https://trustpage.com)  - Trust center platform for publishing security posture and automating security reviews.
+- [TrustSheet](https://github.com/mightypi0301-netizen/trustsheet)  - Local-first CLI and offline browser workbench that drafts security questionnaire answers from an approved control library, with a source citation on every answer.
 - [Tugboat Logic Trust Center](https://tugboatlogic.com)  - Security portal for sharing compliance posture with stakeholders. (discontinued - acquired by OneTrust)
 - [Vanta Trust Center](https://vanta.com/trust)  - Trust center included with Vanta subscriptions, showing real-time compliance status.
 - [Whistic Trust Catalog](https://whistic.com)  - Security profile sharing network connecting vendors and buyers.
