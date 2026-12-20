@@ -149,6 +149,7 @@ Third-party risk management tools for assessing, monitoring, and managing vendor
 - [Panorays](https://panorays.com)  - Third-party security management combining external attack surface assessment with questionnaire automation.
 - [Prevalent](https://prevalent.net)  - Unified third-party risk management with automated assessments, continuous monitoring, and remediation.
 - [ProcessUnity](https://processunity.com)  - Third-party risk management with configurable workflows and risk assessments.
+- [Rampwire](https://rampwire.app)  - Drafts answers to vendor security questionnaires (SOC 2, HECVAT, SIG, CAIQ) from a company's own documents, with citations and confidence flags.
 - [RiskRecon (Mastercard)](https://riskrecon.com)  - Continuous vendor risk assessment through passive data analysis.
 - [SecurityScorecard](https://securityscorecard.com)  - External risk ratings and continuous vendor security monitoring with letter grades (A-F).
 - [ThirdPartyTrust](https://thirdpartytrust.com)  - Collaborative vendor risk management with evidence sharing.
