@@ -52,6 +52,7 @@ Governance, Risk, and Compliance platforms that centralize audit readiness, cont
 | Platform | Target Size | Frameworks | Pricing | Key Strength |
 |----------|-------------|------------|---------|--------------|
 | [TrazTech Workspace](https://traztech.ca) | SMB / Startups | SOC 2, ISO 27001, HIPAA, PIPEDA, Law 25 | Free tier available | Free compliance tracking portal, Canadian privacy expertise |
+| [AEGIS INFINITY Defense Enterprise](https://mb-global-marketplace-commercial.pages.dev/) | Mid-Market to Enterprise | AI Governance, DLP, Agent Guard, SOC | From EUR 3,000 pilot / EUR 3,900/yr | Strictly defensive local Windows x64 suite with offline Ed25519 licensing |
 | [Anecdotes](https://anecdotes.ai) | Mid-Market to Enterprise | SOC 2, ISO 27001, SOX, NIST, custom | Custom | AI-powered evidence mapping across any framework |
 | [Apptega](https://apptega.com) | SMB to Mid-Market | NIST, SOC 2, ISO 27001, CMMC, PCI DSS | Custom | Framework crosswalking, MSP-friendly |
 | [Archer](https://www.archerirm.com) | Enterprise | SOX, SOC 2, NIST, ISO 27001, custom | Enterprise pricing | Mature IRM platform, highly customizable |
