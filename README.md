@@ -202,7 +202,7 @@ Cloud Security Posture Management tools continuously monitor cloud configuration
 - [Google Security Command Center](https://cloud.google.com/security-command-center)  - Native GCP security and CSPM service with vulnerability and threat finding aggregation.
 - [Lacework](https://lacework.com)  - Cloud security platform using behavioral analytics for CSPM and threat detection. (acquired by Fortinet)
 - [Orca Security](https://orca.security)  - Agentless cloud security platform with CSPM, CWPP, and CIEM in a single console.
-- [Prisma Cloud (Palo Alto)](https://www.paloaltonetworks.com/prisma/cloud)  - Comprehensive CNAPP with CSPM, CWP, code security, and CIEM modules.
+- [Prisma Cloud (Palo Alto)](https://www.paloaltonetworks.com/prisma/cloud)  - Full CNAPP with CSPM, CWP, code security, and CIEM modules.
 - [Prowler](https://prowler.pro)  - Open-source CSPM tool for AWS, Azure, and GCP with 1,000+ security checks across AWS, GCP, and Azure. ([GitHub](https://github.com/prowler-cloud/prowler))
 - [ScoutSuite](https://github.com/nccgroup/ScoutSuite)  - Open-source multi-cloud security auditing tool (AWS, Azure, GCP, Alibaba Cloud, Oracle Cloud).
 - [Steampipe](https://steampipe.io)  - Open-source: query any cloud API with SQL. Includes compliance benchmarks for CIS, SOC 2, HIPAA, and more. ([GitHub](https://github.com/turbot/steampipe))
@@ -216,7 +216,7 @@ Regular penetration testing is a requirement or strong recommendation in SOC 2, 
 
 - [AttackForge](https://attackforge.com)  - Pentest management platform for coordinating engagements, tracking findings, and managing retests.
 - [Bugcrowd](https://bugcrowd.com)  - Crowdsourced security testing including bug bounty, pentest, and attack surface management.
-- [Cobalt](https://cobalt.io)  - Pentest-as-a-Service (PtaaS) platform with a vetted pool of pentesters and streamlined retesting.
+- [Cobalt](https://cobalt.io)  - Pentest-as-a-Service (PtaaS) platform with a vetted pool of pentesters and easy retesting.
 - [Cure53](https://cure53.de)  - Boutique penetration testing firm known for auditing major open-source projects.
 - [Detectify](https://detectify.com)  - Automated external attack surface management powered by crowdsourced vulnerability research.
 - [HackerOne](https://hackerone.com)  - Bug bounty and pentest platform with the world's largest ethical hacker community.
@@ -474,7 +474,7 @@ Open-source tools that can be used for compliance automation, security scanning,
 - [CloudQuery](https://github.com/cloudquery/cloudquery)  - High-performance cloud asset inventory powered by a plugin architecture. Sync to PostgreSQL or data lakes.
 - [CloudSploit](https://github.com/aquasecurity/cloudsploit)  - Cloud security configuration scanner for AWS, Azure, GCP, and Oracle Cloud with 300+ checks.
 - [Prowler](https://github.com/prowler-cloud/prowler)  - AWS, Azure, and GCP security assessments with 300+ checks mapped to CIS, SOC 2, HIPAA, PCI DSS, GDPR, and NIST 800-53. The gold standard for open-source cloud security.
-- [ScoutSuite](https://github.com/nccgroup/ScoutSuite)  - Multi-cloud security auditing (AWS, Azure, GCP, Alibaba, Oracle) that produces comprehensive HTML reports.
+- [ScoutSuite](https://github.com/nccgroup/ScoutSuite)  - Multi-cloud security auditing (AWS, Azure, GCP, Alibaba, Oracle) that produces detailed HTML reports.
 - [Steampipe](https://github.com/turbot/steampipe)  - Query cloud APIs with SQL. Includes pre-built compliance benchmarks (CIS, SOC 2, HIPAA, PCI DSS, NIST).
 
 ### Infrastructure as Code (IaC) Security
@@ -492,7 +492,7 @@ Open-source tools that can be used for compliance automation, security scanning,
 - [Nuclei](https://github.com/projectdiscovery/nuclei)  - Fast vulnerability scanner driven by community-contributed YAML templates.
 - [OpenVAS](https://github.com/greenbone/openvas-scanner)  - Open-source vulnerability scanner (Greenbone Community Edition) with 100,000+ NVTs.
 - [Syft](https://github.com/anchore/syft)  - SBOM (Software Bill of Materials) generator for container images and filesystems.
-- [Trivy](https://github.com/aquasecurity/trivy)  - Comprehensive vulnerability scanner for containers, filesystems, git repos, Kubernetes, and IaC. Fast and easy to use.
+- [Trivy](https://github.com/aquasecurity/trivy)  - Vulnerability scanner for containers, filesystems, git repos, Kubernetes, and IaC. Fast and easy to use.
 
 ### Compliance as Code
 

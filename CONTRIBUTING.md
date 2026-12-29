@@ -1,6 +1,6 @@
 # Contributing to Awesome Compliance Automation
 
-Thank you for your interest in contributing! This list is maintained by [TrazTech](https://traztech.ca) and aims to be the most comprehensive compliance automation resource on GitHub.
+Thank you for your interest in contributing! This list is maintained by [TrazTech](https://traztech.ca) and aims to be the most complete compliance automation resource on GitHub.
 
 ## Guidelines
 
