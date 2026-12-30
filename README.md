@@ -105,6 +105,7 @@ Automating evidence gathering is critical to reducing audit fatigue and keeping 
 - [CloudQuery](https://cloudquery.io)  - Open-source: sync cloud assets to a database for evidence snapshots. ([GitHub](https://github.com/cloudquery/cloudquery))
 - [Drata Autopilot](https://drata.com)  - Continuous evidence collection with automated screenshots and API-based config pulls.
 - [Hyperproof Hypersync](https://hyperproof.io)  - Syncs evidence from cloud providers, SaaS tools, and ticketing systems on a schedule.
+- [Liebreich Zero-Egress Compliance Gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate)  - Open-source (MIT): zero-egress Python CLI and GitHub Action emitting SARIF 2.1.0 alerts and SHA-256/Ed25519 audit evidence receipts for DORA, NIS2, EU AI Act, and ISO 27001. ([GitHub](https://github.com/Liebreich-Software/zero-egress-compliance-gate))
 - [Orca Security](https://orca.security)  - Agentless cloud evidence collection across workloads, configurations, and identities.
 - [Prowler](https://prowler.pro)  - Open-source: automated security assessments that produce compliance-ready evidence for AWS, Azure, and GCP. ([GitHub](https://github.com/prowler-cloud/prowler))
 - [Qualys Policy Compliance](https://www.qualys.com/apps/policy-compliance/)  - Automated configuration evidence gathering with CIS benchmark mapping.
