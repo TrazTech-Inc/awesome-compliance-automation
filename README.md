@@ -63,6 +63,7 @@ Governance, Risk, and Compliance platforms that centralize audit readiness, cont
 | [Hyperproof](https://hyperproof.io) | Mid-Market to Enterprise | SOC 2, ISO 27001, HIPAA, PCI DSS, NIST, FedRAMP | Custom | Hypersync evidence collection, cross-framework mapping |
 | [Laika](https://heylaika.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, PCI DSS, GDPR | Custom | Combines platform with compliance advisory |
 | [LogicGate Risk Cloud](https://www.logicgate.com) | Mid-Market to Enterprise | SOC 2, ISO 27001, NIST, SOX, custom | Custom | No-code workflow builder, flexible data model |
+| [MultiFW](https://www.multifw.com) | SMB to Enterprise | LGPD, ISO 27001, NIST CSF 2.0, Central Bank of Brazil rules, 250+ frameworks | Custom | Brazilian regulatory coverage, vendor due diligence, interface in Portuguese, English and Spanish |
 | [OneTrust](https://onetrust.com) | Enterprise | GDPR, CCPA, ISO 27001, NIST, 100+ regulations | Enterprise pricing | Privacy-first, largest regulatory intelligence database |
 | [Ostendio](https://ostendio.com) | SMB to Mid-Market | SOC 2, ISO 27001, HIPAA, FedRAMP | Custom | MyVCM platform, collaborative audit prep |
 | [Resolver (Kroll)](https://www.resolver.com) | Enterprise | SOX, SOC 2, ISO 27001, NIST | Enterprise pricing | Integrated risk management |
