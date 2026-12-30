@@ -170,6 +170,7 @@ Compliance frameworks (SOC 2, ISO 27001, HIPAA, PCI DSS) require regular securit
 - [Mimecast Awareness Training](https://www.mimecast.com/products/awareness-training/)  - Video-based micro-learning modules with humor-driven content.
 - [Ninjio](https://ninjio.com)  - Hollywood-style animated security awareness episodes based on real breaches.
 - [Proofpoint Security Awareness Training](https://www.proofpoint.com/us/products/security-awareness-training)  - Threat-driven security awareness with real-world phishing intelligence.
+- [RansomLeak](https://ransomleak.com)  - Interactive 3D security awareness training with phishing simulations by email, SMS, and voice, and completion evidence sent to Vanta and Drata. Free for individuals.
 - [Riot (by Mantra)](https://tryriot.com)  - Automated security awareness with conversational phishing simulations via Slack/Teams.
 - [SANS Security Awareness](https://www.sans.org/security-awareness-training/)  - Training content from SANS Institute with role-based learning paths.
 
