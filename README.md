@@ -528,6 +528,7 @@ Open-source tools that can be used for compliance automation, security scanning,
 
 ### Privacy & Data Protection
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Pytest plugin that checks recorded AI agent traces and tool calls offline, including privacy checks.
 - [Fides (Ethyca)](https://github.com/ethyca/fides)  - Open-source privacy engineering platform for data mapping, consent, and DSR automation.
 - [OpenDPO](https://github.com/nicbou/open-dpo)  - Open-source data protection officer tools.
 
