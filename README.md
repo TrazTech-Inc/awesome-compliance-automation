@@ -528,6 +528,7 @@ Open-source tools that can be used for compliance automation, security scanning,
 
 ### Privacy & Data Protection
 
+- [DPDP Privacy Notice Generator & Checklist](https://github.com/KUSHALPURIRI7/dpdp-privacy-notice-generator) - Free open-source browser tool that drafts consent notices for India's DPDP Act and generates a checklist of missing details.
 - [Fides (Ethyca)](https://github.com/ethyca/fides)  - Open-source privacy engineering platform for data mapping, consent, and DSR automation.
 - [OpenDPO](https://github.com/nicbou/open-dpo)  - Open-source data protection officer tools.
 
