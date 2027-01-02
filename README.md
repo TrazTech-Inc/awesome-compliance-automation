@@ -528,6 +528,7 @@ Open-source tools that can be used for compliance automation, security scanning,
 
 ### Privacy & Data Protection
 
+- [DPOKit](https://github.com/adamzz98/DPOKit)  - Scans a codebase for the personal data it collects, stores and shares, and maps each finding to the data-protection laws of 18 Arab countries with article numbers.
 - [Fides (Ethyca)](https://github.com/ethyca/fides)  - Open-source privacy engineering platform for data mapping, consent, and DSR automation.
 - [OpenDPO](https://github.com/nicbou/open-dpo)  - Open-source data protection officer tools.
 
